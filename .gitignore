@@ -1,0 +1,5 @@
+pyAgxArm/
+__pycache__/
+.codex
+*.pyc
+.vscode/
